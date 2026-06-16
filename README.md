@@ -24,11 +24,9 @@
 
 ---
 
-## 🎯 Project Overview
+## Description
 
-Nusantara Q is a self-initiated iOS game project that combines **game development and cultural preservation** by transforming traditional Indonesian batik motifs into interactive puzzle gameplay.
-
-The main challenge was generating **batik patterns procedurally without using external image assets**, and dynamically converting them into playable puzzle pieces using `SKTexture`.
+Nusantara Q is a SpriteKit-based iOS mobile likes puzzle game that features traditional Indonesian batik patterns. I made to fill my time between online classes during the pandemic. Inspired by the unique batik patterns from different regions across Indonesia, players are challenged to arrange puzzle pieces until they form a complete batik image. This was also the first iOS game I ever built. I designed five levels with increasing difficulty, each inspired by a different island in Indonesia. What makes it interesting is that none of the batik patterns generate by from codes. This project was my first time working with Core Graphics and SpriteKit.
 
 
 ## 📌 Project Type
